@@ -58,7 +58,7 @@ const seed = async () => {
 
   // Create Election settings
   await Election.create({
-    title: 'Gram Panchayat Pradhan Election 2025',
+    title: 'Gram Panchayat Pradhan Election 2026',
     village: 'Rampur & Surrounding Villages',
     isActive: false
   });
