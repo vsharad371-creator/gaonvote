@@ -1,0 +1,66 @@
+@import url('https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;500;600;700;800&family=Noto+Sans:wght@300;400;500;600&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --saffron: #f97316;
+  --saffron-dark: #ea580c;
+  --green: #16a34a;
+  --bg: #fffbeb;
+}
+
+body {
+  font-family: 'Noto Sans', sans-serif;
+  background-color: #fffbef;
+  min-height: 100vh;
+}
+
+h1, h2, h3, h4 {
+  font-family: 'Baloo 2', cursive;
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-orange-500 hover:bg-orange-600 text-white font-semibold py-3 px-6 rounded-xl transition-all duration-200 shadow-md hover:shadow-lg active:scale-95 font-display;
+  }
+  .btn-secondary {
+    @apply bg-white border-2 border-orange-400 text-orange-600 font-semibold py-3 px-6 rounded-xl transition-all duration-200 hover:bg-orange-50 active:scale-95 font-display;
+  }
+  .btn-success {
+    @apply bg-green-600 hover:bg-green-700 text-white font-semibold py-3 px-6 rounded-xl transition-all duration-200 shadow-md active:scale-95 font-display;
+  }
+  .btn-danger {
+    @apply bg-red-500 hover:bg-red-600 text-white font-semibold py-2 px-4 rounded-lg transition-all duration-200 text-sm active:scale-95;
+  }
+  .card {
+    @apply bg-white rounded-2xl shadow-md border border-orange-100 p-6;
+  }
+  .input-field {
+    @apply w-full border-2 border-gray-200 rounded-xl px-4 py-3 text-gray-800 focus:outline-none focus:border-orange-400 transition-colors bg-white placeholder-gray-400;
+  }
+  .badge-pending {
+    @apply bg-yellow-100 text-yellow-700 text-xs font-semibold px-2 py-1 rounded-full;
+  }
+  .badge-approved {
+    @apply bg-green-100 text-green-700 text-xs font-semibold px-2 py-1 rounded-full;
+  }
+  .badge-rejected {
+    @apply bg-red-100 text-red-700 text-xs font-semibold px-2 py-1 rounded-full;
+  }
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: #f1f1f1; }
+::-webkit-scrollbar-thumb { background: #fb923c; border-radius: 3px; }
+
+/* Pattern background for hero */
+.india-pattern {
+  background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23f97316' fill-opacity='0.06'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+}
+
+/* OTP input box */
+.otp-input {
+  @apply w-12 h-12 text-center text-xl font-bold border-2 border-gray-300 rounded-xl focus:border-orange-500 focus:outline-none;
+}
